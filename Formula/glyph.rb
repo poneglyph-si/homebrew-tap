@@ -3,12 +3,12 @@
 class Glyph < Formula
   desc "poneglyph CLI and Claude Code hook: write and read what your agents know about you"
   homepage "https://poneglyph.si"
-  version "0.2.9"
+  version "0.2.10"
 
   on_macos do
     on_arm do
-      url "https://github.com/poneglyph-si/homebrew-tap/releases/download/v0.2.9/glyph-v0.2.9-aarch64-apple-darwin.tar.gz"
-      sha256 "bff7b63826b7065c30ba66904b9346d9757d8cc3147e8a8e19e5b425489714ff"
+      url "https://github.com/poneglyph-si/homebrew-tap/releases/download/v0.2.10/glyph-v0.2.10-aarch64-apple-darwin.tar.gz"
+      sha256 "311c54171aca3297570376849cd18a69c9e567a75e935c131ddc9c041d15531d"
     end
   end
 
